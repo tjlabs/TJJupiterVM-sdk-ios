@@ -4,6 +4,7 @@ import TJLabsAuth
 import TJLabsCommon
 
 public class TJJupiterVMAuth {
+    
     public static let shared = TJJupiterVMAuth()
     
     var deviceModel: String = ""
