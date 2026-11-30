@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		LXETJuaInS6Lkc+wSHvCjaswuZc=
+		j1qMepGumVb/WK8ZnFSy6HCmZQY=
 		</data>
 		<key>ios-arm64/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>ios-arm64/TJLabsJupiter.framework/TJLabsJupiter</key>
 		<data>
-		Ru/GORTk0w/R3b/t9jHFm2jzvcM=
+		c0hp2PVfG1Xk7tlQpX6AJB5HMqQ=
 		</data>
 		<key>ios-arm64/TJLabsJupiter.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Di2g+VhcIalFP6uZXQGdUB+NzSo=
+		7FqyqMscAwLkQLlf233nuA/WFxI=
 		</data>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/DWARF/TJLabsJupiter</key>
 		<data>
-		F5xavkVHgKdMvafno6dOvorOkog=
+		MKY6baIn7XVbZ/Ow1YUNax2i+IE=
 		</data>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<data>
-		zXm79gjhOM25SjxI7y7t7BS7yxs=
+		VqadIkGB71uB9tYhJpYE0hak3A0=
 		</data>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<data>
-		LXETJuaInS6Lkc+wSHvCjaswuZc=
+		j1qMepGumVb/WK8ZnFSy6HCmZQY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<data>
-		LXETJuaInS6Lkc+wSHvCjaswuZc=
+		j1qMepGumVb/WK8ZnFSy6HCmZQY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
@@ -110,11 +110,11 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/TJLabsJupiter</key>
 		<data>
-		xOZNfQ0uVkg9/GSdFHZYs0VN0M4=
+		kBJDvgrBgDwJx1ZrjSc0rUeItho=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		Ivlv15l2INR0jPwRnsPdqRqSGZM=
+		VVG5kc1a59vvDCRioaObx5p0Rs0=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -122,15 +122,15 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/DWARF/TJLabsJupiter</key>
 		<data>
-		etQ4Cuz1q87gdM77k1QqKoSZO/0=
+		O3bsrFaHtqr1DqK+hEQJPdhfMbE=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<data>
-		3N2mNJlijx3D1dg3LsotiCDgdp4=
+		rlptzBTmojLjZHhuD7HxEFAb8Zw=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/x86_64/TJLabsJupiter.yml</key>
 		<data>
-		MPY5rDU3e0fjihCZYkrtP84iFPg=
+		0pq+LgF5CyNIFBYCDvcj9ID5NMY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		LXETJuaInS6Lkc+wSHvCjaswuZc=
+		j1qMepGumVb/WK8ZnFSy6HCmZQY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		LXETJuaInS6Lkc+wSHvCjaswuZc=
+		j1qMepGumVb/WK8ZnFSy6HCmZQY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -202,11 +202,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/TJLabsJupiter</key>
 		<data>
-		MXMp5nWWerFK2zk5p0cvNUfL3bU=
+		dK6rrF5Xw7d9BIuC5P1HQ5ckqMM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/_CodeSignature/CodeResources</key>
 		<data>
-		JOAGoOUjtEKooFymYdde1A5qG5I=
+		RFWBN227gtdUrEBx7YGhugYEopQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -214,15 +214,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/DWARF/TJLabsJupiter</key>
 		<data>
-		fMMpmxpniMnGFoNwMirVFo/Wz8Q=
+		UC32HCiGvDGmUT4atOdtu5q/1vk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<data>
-		zNUQLgUidkrH5RfCpsofx1yCfJc=
+		ck2NkVXxQMtM1M07eLevW38C2cw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/x86_64/TJLabsJupiter.yml</key>
 		<data>
-		9VAb9AG1e0lzux6+aPYXaEWdLhY=
+		nXgUVDMa4QH4fsF4ESWLhd2+x3A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
 		<data>
@@ -269,7 +269,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5MH7kYkMLX7ptJ8KxzlwdD2wqvEUahPTRzcvlSmHZA=
+			1oOI3FjDpouGyLOkJ2ztWYoEyv/XjYOafHNeeInnD9E=
 			</data>
 		</dict>
 		<key>ios-arm64/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -304,14 +304,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VOeUHL/pPLKFbUuM9fNBU66MJhX9G+pSnOywOFEiMm0=
+			MHvOE5nS/SLaefghaOvwrewkzHzxR0Za7upr7S0OpFY=
 			</data>
 		</dict>
 		<key>ios-arm64/TJLabsJupiter.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EaQDsbWSrpfm3glRXoYJK9WwIn+zd8VquW9PxMUrOUw=
+			L2tnAzwC7qnNBl6O9glH9vtjTO4A3VIijooES/99e70=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Info.plist</key>
@@ -325,14 +325,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			k9YE/0NYhzXOv15blfr8PouSphOuna7fun63GQJVfzw=
+			VmEqguE22P5r+AXOLqsRUCPyfCdL5HkTcG/S1hC/DMA=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			omAYHfLo+sO8hZ4iK87R2t4q78GGK9nIgDcItMZmxPc=
+			/ztRbgF7FLjkw9buQEZpvSk2kqFbgkrLQxpBwq9jCi8=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
@@ -387,7 +387,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5MH7kYkMLX7ptJ8KxzlwdD2wqvEUahPTRzcvlSmHZA=
+			1oOI3FjDpouGyLOkJ2ztWYoEyv/XjYOafHNeeInnD9E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
@@ -415,7 +415,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5MH7kYkMLX7ptJ8KxzlwdD2wqvEUahPTRzcvlSmHZA=
+			1oOI3FjDpouGyLOkJ2ztWYoEyv/XjYOafHNeeInnD9E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
@@ -457,14 +457,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XVD5i3IKny603N4/W77GC0XD4G7zTkLoJkKkYaTnjf4=
+			p+q7B+kV7uANPlTTQub/GLgHlNGrPQZFwyH5/LLAWCc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ItW3egiFLwIAwxxu0fhvUkmIAaZIGRqgyAjC2CcrdGQ=
+			ONB19e8sSyUpsN+H89oUV5QHJKM4OqoBTsHFn4+PrEY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/TJLabsJupiter.framework/Versions/Current</key>
@@ -483,21 +483,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lAaiqDiH3te2Bzq7g2p5rXbR8BbyQzuaBFHxNeB91z4=
+			YbS645kpUE3Oocj/uFcksPm/kwJ4XrtOj4Gt3sYt9i8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			N9pMvLUf0Iyt3fj+chOhzCsy+1+PUA1qpUASNvqV3bo=
+			CV7w3zUDxC3+FyiuCnyOkurVvs8tb/G8o6UDKwwQEVs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/x86_64/TJLabsJupiter.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SyeysbVkRK3cy/NL35SsyFFaWqvdzVEo/MW7HoorWmM=
+			t69aELfTGytJClQ9msoI3+Lg9gIHTTyPmnIH8NigPIY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
@@ -560,7 +560,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5MH7kYkMLX7ptJ8KxzlwdD2wqvEUahPTRzcvlSmHZA=
+			1oOI3FjDpouGyLOkJ2ztWYoEyv/XjYOafHNeeInnD9E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -588,7 +588,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5MH7kYkMLX7ptJ8KxzlwdD2wqvEUahPTRzcvlSmHZA=
+			1oOI3FjDpouGyLOkJ2ztWYoEyv/XjYOafHNeeInnD9E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/Modules/TJLabsJupiter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -623,14 +623,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FdshZm7StSPSQZp2Vj10Rlv/qhSJr+6jD5u2ImV3fHg=
+			UpgPT5ct36sSknT6Mj0Hi3w06AWy8HSb1mUSr8HLlAs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TJLabsJupiter.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3W0fcDDI+Py6/eV6eyZObtwSuZLiw2lcxWMZKGLVYfA=
+			J2UXp12FydVJjtE7Tv/kGtlY3O1TLdVO46pqXp77c9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Info.plist</key>
@@ -644,21 +644,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nqaWHq1wxhvVGrzOiVQ9V8lPl2BRFwFjDxWx8q95BZA=
+			2kZpu8d2uid38bBkarNZpDxyqK+KiA3GU3VvcrWHZdw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/aarch64/TJLabsJupiter.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Cb8vYXvzlKJ+dJ4D1E7e0iDnRnFmonQ3y2g0TRIMaG4=
+			siPVx9/bUe/2hq1hzdr/Ef5CVVK7MfLrJR0uVSwrszc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Relocations/x86_64/TJLabsJupiter.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9m8gzo9Vd8cRnNy2M0v73FXp27waMHmd2+oTMQN2whI=
+			x39EkM5iwRL8AYew0Ebue9Li4RsWexvyNqnq53eNV6c=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/TJLabsJupiter.framework.dSYM/Contents/Resources/Swift/aarch64/TJLabsAuth.swiftinterface</key>
